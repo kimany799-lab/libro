@@ -1,0 +1,6 @@
+{
+  "name": "Feliz Primer Mes Mi Niña",
+  "description": "Libro interactivo de recuerdos en 3D con portada dura, paso de páginas realista, cartas dedicadas y álbum de fotografías.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
